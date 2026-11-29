@@ -270,7 +270,7 @@ El límite existe y es cero.
 
 ### Analizar la diferenciabilidad de: $f(x, y) = \begin{cases} \frac{x^2 y}{\sqrt{x^2 + y^2}} & \text{si } (x, y) \neq (0, 0) \\ 0 & \text{si } (x, y) = (0, 0) \end{cases}$ (2016-04)
 
-1. Analizar la diferenciabilidad fuera de $(0, 0)$:
+1. Analizar la diferenciabilidad con $(x, y) \neq (0, 0)$:
    1. La función es un cociente de funciones.
    2. El numerador $x^2 y$ es diferenciable en todo $\mathbb{R}^2$ por ser un polinomio común.
    3. El denominador $\sqrt{x^2 + y^2}$ es una composición de funciones entre el polinomio $x^2 + y^2$ y la función raíz cuadrada.
@@ -280,7 +280,7 @@ El límite existe y es cero.
       4. Además el denominador no se anula en $\mathbb{R}^2 - \lbrace (0, 0) \rbrace$.
    4. Por teorema se sabe que todo cociente de funciones diferenciables donde el denominador no se anula es diferenciable. Como el denominador no se anula en $\mathbb{R}^2 - \lbrace (0, 0) \rbrace$, el teorema aplica.
    5. Por lo tanto la función es diferenciable en todo $\mathbb{R}^2 - \lbrace (0, 0) \rbrace$. ✅
-2. Analizar la diferenciabilidad en $(0, 0)$:
+2. Analizar la diferenciabilidad con $(x, y) = (0, 0)$:
    1. $\lim_{(x, y) \to (0, 0)} f(x, y)$ debe ser igual a $f(0, 0)$.
    2. $f(0, 0) = 0$
    3. $\lim_{(x, y) \to (0, 0)} \frac{x^2 y}{\sqrt{x^2 + y^2}}$
@@ -321,7 +321,12 @@ El límite existe y es cero.
 
 ### Analizar la diferenciabilidad de: $f(x, y) = \begin{cases} \frac{x y}{\sqrt{x^2 + y^2}} & \text{si } (x, y) \neq (0, 0) \\ 0 & \text{si } (x, y) = (0, 0) \end{cases}$ (2026-11)
 
-$\dots$
+1. Analizar la diferenciabilidad con $(x, y) \neq (0, 0)$:
+   1. La función es un cociente de funciones.
+   2. El numerador es un polinomio que es diferenciable en todo $\mathbb{R}^2$
+   3. El denominador es una función compuesta por un polinomio y la función raíz cuadrada. El polinomio es diferenciable en todo $\mathbb{R}^2$. La raíz no está definida cuando su entrada es negativa, pero el polinomio nunca es negativo.
+   4. Como $(x, y) \neq (0, 0)$, el denominador nunca es cero y por lo tanto $f$ está definida en todo $\mathbb{R}^2$ y es diferenciable en todo $\mathbb{R}^2$.
+   5. Por teorema, todo cociente de funciones diferenciables donde el denominador no es nulo resulta en una función diferenciable, por lo cual $f$ es diferenciable en todo $\mathbb{R}^2$.
 
 ### Analizar la diferenciabilidad de:
 

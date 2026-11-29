@@ -317,8 +317,8 @@
   - [Límite](#límite)
   - [Continuidad](#continuidad-2)
   - [Derivadas parciales](#derivadas-parciales-1)
-  - [Diferenciabilidad](#diferenciabilidad-1)
   - [Plano tangente y linealización](#plano-tangente-y-linealización)
+  - [Diferenciabilidad](#diferenciabilidad-1)
   - [Gradiente y derivada direccional](#gradiente-y-derivada-direccional)
   - [Extremos](#extremos)
 - [3. Teoría de números](#3-teoría-de-números-1)
@@ -327,6 +327,7 @@
     - [MCD y MCM](#mcd-y-mcm)
   - [Números racionales $\\mathbb{Q}$](#números-racionales-mathbbq-1)
   - [Números irracionales $\\mathbb{I}$ y reales $\\mathbb{R}$](#números-irracionales-mathbbi-y-reales-mathbbr)
+  - [Números reales $\\mathbb{R}$](#números-reales-mathbbr-1)
   - [Números complejos $\\mathbb{C}$](#números-complejos-mathbbc-1)
 - [4. Relaciones entre conjuntos](#4-relaciones-entre-conjuntos-1)
   - [Relaciones](#relaciones)
@@ -334,6 +335,7 @@
   - [Relaciones de orden](#relaciones-de-orden)
   - [Relaciones de equivalencia](#relaciones-de-equivalencia-1)
   - [Congruencia](#congruencia)
+  - [Resumen de tipos de relaciones](#resumen-de-tipos-de-relaciones)
 - [5.1. Estructuras algebraicas](#51-estructuras-algebraicas-1)
   - [Definiciones generales](#definiciones-generales)
   - [Tipos de estructuras](#tipos-de-estructuras)
@@ -1426,17 +1428,17 @@ La multiplicación de enteros es cerrada. Propiedades:
 
 - La división de enteros es una operación "especial" porque no es cerrada.
 - La división **exacta** se define como:
-  - Dados dos enteros $a$ y $b$ con $b \neq 0$, se dice que $b$ divide a $a$, denotado como $b | a$, si existe un entero $c$ tal que $a = b \cdot c$. En este caso se dice que:
+  - Dados dos enteros $a$ y $b$ con $b \neq 0$, se dice que $b$ divide a $a$, denotado como $b \mid a$, si existe un entero $c$ tal que $a = b \cdot c$. En este caso se dice que:
     - $b$ es un **divisor** de $a$
     - $a$ es **divisible** por $b$
     - $a$ es un **múltiplo** de $b$.
 - Propiedades:
-  - $a | a$ ($a = a \cdot c$ con $c = 1$)
-  - $1 | a$
-  - $a | 0$
-  - Si $a | b$ entonces $a | -b$, $-a | b$ y $-a | -b$
-  - Si $a | b$ y $b | c$ entonces $a | c$
-  - Si $a | b$ y $a | c$ entonces $a | (b + c)$
+  - $a \mid a$ ($a = a \cdot c$ con $c = 1$)
+  - $1 \mid a$
+  - $a \mid 0$
+  - Si $a \mid b$ entonces $a \mid -b$, $-a \mid b$ y $-a \mid -b$
+  - Si $a \mid b$ y $b \mid c$ entonces $a \mid c$
+  - Si $a \mid b$ y $a \mid c$ entonces $a \mid (b + c)$
 
 #### División inexacta (con resto)
 
@@ -1458,7 +1460,7 @@ La multiplicación de enteros es cerrada. Propiedades:
 - Ejemplo: $2, 3, 5, 7$ son primos. $4, 6, 8, 9$ son compuestos.
 - Propiedades:
   - Hay infinitos números primos.
-  - Si $m$ es un entero compuesto, entonces existe un número primo $p$ tal que $p | m$. Esto implica que todo entero compuesto es divisible por un número primo y por lo tanto todo entero compuesto se puede descomponer en factores primos. Esta factorización es única salvo el orden de los factores.
+  - Si $m$ es un entero compuesto, entonces existe un número primo $p$ tal que $p \mid m$. Esto implica que todo entero compuesto es divisible por un número primo y por lo tanto todo entero compuesto se puede descomponer en factores primos. Esta factorización es única salvo el orden de los factores.
 
 #### Teorema Fundamental de la Aritmética
 
@@ -1472,8 +1474,8 @@ La multiplicación de enteros es cerrada. Propiedades:
 #### Definición
 
 - Dados $a, b \in \mathbb{Z}$ donde $a$ y $b$ no son simultáneamente nulos, existe un único entero $d > 0$ tal que:
-  1. $d | a$ y $d | b$
-  2. Si $c | a$ y $c | b$, entonces $c | d$
+  1. $d \mid a$ y $d \mid b$
+  2. Si $c \mid a$ y $c \mid b$, entonces $c \mid d$
 - Este entero $d$ se denomina **máximo común divisor** entre $a$ y $b$, y se denota como $d = \text{mcd}(a, b)$.
 - Ejemplo:
   - Hallar $\text{mcd}(45, 60)$.
@@ -1515,8 +1517,8 @@ La multiplicación de enteros es cerrada. Propiedades:
 #### Definición
 
 - Dados $a, b \in \mathbb{Z}$, existe un único $m \in \mathbb{Z}$ tal que:
-  1. $a | m$ y $b | m$
-  2. Si existe $M$ tal que $a | M$ y $b | M$, entonces $m | M$
+  1. $a \mid m$ y $b \mid m$
+  2. Si existe $M$ tal que $a \mid M$ y $b \mid M$, entonces $m \mid M$
 - Este entero $m$ se denomina **mínimo común múltiplo** entre $a$ y $b$, y se denota como $m = \text{mcm}[a, b]$.
 
 ## Números Reales $\mathbb{R}$
@@ -2615,43 +2617,70 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 ## Función de varias variables
 
-- $f: D \subset \mathbb{R}^n \to \mathbb{R}$ asigna a cada $n$-upla $(x_1,\dots,x_n)$ un único real.
-- **Dominio** $Dom(f)$: entradas para las que $f$ está definida. **Imagen** $Im(f)$: todos los valores de salida posibles.
+- $f: D \subset \mathbb{R}^n \to \mathbb{R}$ asigna a cada $n$-upla $(x_1, \dots, x_n)$ un único real.
+- **Dominio** $Dom(f)$: entradas para las que $f$ está definida.
+- **Imagen** $Im(f)$: todos los valores de salida posibles.
 
 ## Límite
 
-- $\lim_{(x,y)\to(x_0,y_0)} f(x,y)=L$ si $\forall \epsilon>0\ \exists\delta>0$ tal que $0<\sqrt{(x-x_0)^2+(y-y_0)^2}\le\delta \Rightarrow |f(x,y)-L|<\epsilon$.
+- $\lim_{(x, y) \to (x_0, y_0)} f(x, y) = L$ si $\forall \epsilon > 0 \ \exists \delta >0$ tal que $0 < \sqrt{(x - x_0)^2 + (y - y_0)^2} \le \delta \Rightarrow |f(x, y) - L|< \epsilon$.
 - Se puede llegar al punto por **infinitos caminos**: si dos caminos dan límites distintos, **el límite no existe**. Si dan lo mismo, hay que demostrarlo formalmente.
-- **Teorema del encaje**: si $g\le f\le h$ cerca de $(x_0,y_0)$ y $\lim g=\lim h=L$, entonces $\lim f=L$.
-- **Propiedades**: el límite de suma, producto por escalar, producto y cociente (con $M\neq0$) es la suma, producto, etc. de los límites. Si $M=0$ y $L\ne0$, el cociente no tiene límite.
-- **Coordenadas polares**: $x=r\cos\theta,\ y=r\sin\theta$; $(x,y)\to(0,0)\iff r\to0$ (para cualquier $\theta$).
+- **Teorema del encaje**: si $g \le f \le h$ cerca de $(x_0, y_0)$ y $\lim g = \lim h = L$, entonces $\lim f = L$.
+- **Propiedades**: el límite de suma, producto por escalar, producto y cociente (con $M \neq 0$) es la suma, producto, etc. de los límites. Si $M = 0$ y $L \ne 0$, el cociente no tiene límite.
+- **Coordenadas polares**:
+  - $x = r \cos \theta$
+  - $y = r \sin \theta$
+  - $cos^2 \theta + sin^2 \theta = 1$
+  - $(x, y) \to (0, 0) \iff r \to 0$ (para cualquier $\theta$).
 
 ## Continuidad
 
-- $f$ es continua en $(x_0,y_0)$ si: (1) $f(x_0,y_0)$ está definida, (2) el límite existe, (3) $\lim f = f(x_0,y_0)$.
-- Suma, resta, producto y cociente (con denominador $\ne0$) de continuas son continuas. La composición de continuas es continua.
+- $f$ es continua en $(x_0, y_0)$ si:
+  - (1) $f(x_0, y_0)$ está definida
+  - (2) el límite existe
+  - (3) el límite coincide con el valor de la función en el punto
+- Suma, resta, producto y cociente (con denominador $\ne0$) de continuas son continuas.
+- La composición de continuas es continua.
 
 ## Derivadas parciales
 
-- $\dfrac{\partial f}{\partial x}=\lim_{h\to0}\dfrac{f(x+h,y)-f(x,y)}{h}$, análogamente para $y$. En la práctica: derivar respecto de una variable tratando a la otra como constante.
-
-## Diferenciabilidad
-
-- $f$ es **diferenciable** en $(x_0,y_0)$ si
-  $$\lim_{(x,y)\to(x_0,y_0)}\frac{f(x,y)-\left[f(x_0,y_0)+f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0)\right]}{\sqrt{(x-x_0)^2+(y-y_0)^2}}=0$$
-- Diferenciable $\Rightarrow$ continua. (El recíproco **no** vale.)
-- Si existen $f_x, f_y$ y son **continuas** en un entorno del punto $\Rightarrow$ $f$ es diferenciable. (Que existan en el punto no alcanza.)
-- Suma, resta, producto por escalar, producto y cociente (con denominador $\neq 0$) de diferenciables son diferenciables.
+- $f_x = \lim_{h \to 0} \frac{f(x + h, y) - f(x, y)}{h}$
+- $f_y = \lim_{h \to 0} \frac{f(x, y + h) - f(x, y)}{h}$
+- En la práctica: derivar respecto de una variable implica tratar a la otra como constante.
+- Ejemplo:
+  - $f(x, y) = x^2y + 3xy^2$
+  - $f_x = 2xy + 3y^2$
+  - $f_y = x^2 + 6xy$
+- Ejemplo por definición:
+  - $f(x, y) = x^2y + 3xy^2$
+  - $f_x = \lim_{h \to 0} \frac{(x + h)^2y + 3(x + h)y^2 - (x^2y + 3xy^2)}{h}$
+  - $\lim_{h \to 0} \frac{(x^2 + 2xh + h^2)y + 3xy^2 + 3hy^2 - x^2y - 3xy^2}{h}$
+  - $\lim_{h \to 0} \frac{2xhy + h^2y + 3hy^2}{h} = \lim_{h \to 0} (2xy + hy + 3y^2) = 2xy + 3y^2$
 
 ## Plano tangente y linealización
 
 - Plano tangente: $z=f(x_0,y_0)+f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0)$.
 - **Linealización** $L(x,y)$: la función lineal anterior; su gráfica es el plano tangente.
 
+## Diferenciabilidad
+
+- Definición formal de diferenciabilidad en un punto $(x_0, y_0)$:
+  - $\lim_{(x, y) \to (x_0, y_0)} \frac{f(x, y) - \left[f(x_0, y_0) + f_x(x_0, y_0)(x - x_0)+ f_y(x_0, y_0)(y - y_0) \right]}{\sqrt{(x - x_0)^2 + (y - y_0)^2}} = 0$
+- Definición intuitiva de diferenciabilidad en un punto $(x_0, y_0)$:
+  - La definición es un límite de un cociente donde el numerador representa la diferencia entre la función y su aproximación mediante el plano tangente, mientras que el denominador representa la distancia al punto.
+  - Para que el cociente tienda a cero, el numerador debe tender a cero más rápido que el denominador. Esto significa que el error cometido al aproximar la función mediante su plano tangente se vuelve despreciable en comparación con la distancia al punto.
+  - Por lo tanto, una función es diferenciable en un punto si puede aproximarse localmente mediante un plano tangente, de manera que el error de dicha aproximación sea despreciable respecto de la distancia al punto.
+- Toda función diferenciable en un punto es continua en ese punto y además existen sus derivadas parciales en ese punto. Sin embargo, sus derivadas parciales no necesariamente deben ser continuas en ese punto.
+- Que una función sea continua en un punto no implica que sea diferenciable en ese punto.
+- Si existen $f_x, f_y$ y son **continuas** en un entorno del punto $\Rightarrow$ $f$ es diferenciable. Simplemente que existan en el punto no alcanza.
+- Suma, resta, producto por escalar, producto y cociente (con denominador $\neq 0$) de funciones diferenciables resulta en funciones diferenciables.
+
 ## Gradiente y derivada direccional
 
-- **Gradiente**: $\nabla f=(f_x,f_y)$.
-- **Derivada direccional** según un vector unitario $\vec v$: $D_{\vec v}f=\lim_{t\to0}\frac{f((x,y)+t\vec v)-f(x,y)}{t}$. Si $f$ es diferenciable: $D_{\vec v}f=\nabla f\cdot\vec v$.
+- **Gradiente**: $\nabla f=(f_x,f_y)$
+- **Derivada direccional** según un vector unitario $\vec v$:
+  - $D_{\vec v}f=\lim_{t\to0}\frac{f((x,y)+t\vec v)-f(x,y)}{t}$.
+  - Si $f$ es diferenciable: $D_{\vec v}f=\nabla f\cdot\vec v$.
 - El gradiente apunta en la **dirección de máximo crecimiento**, y la máxima razón de cambio es $|\nabla f|$.
 
 ## Extremos
@@ -2671,18 +2700,32 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 ## Números enteros $\mathbb{Z}$
 
 - Suma y producto son **cerrados**, asociativos, conmutativos, con neutro ($0$ y $1$) y el producto es distributivo respecto de la suma. Hay leyes de monotonía (al multiplicar por un negativo se invierte la desigualdad).
-- **Divisibilidad**: $b\mid a\iff\exists c\in\mathbb{Z}:\ a=b\cdot c$ ($b$ divisor de $a$, $a$ múltiplo de $b$). Propiedades: $a\mid a$, $1\mid a$, $a\mid 0$; transitiva; si $a\mid b$ y $a\mid c$ entonces $a\mid(b+c)$.
-- **División con resto**: $a=b\cdot c+r$, con $0\le r<|b|$. Cociente $c$ y resto $r$ son **únicos**.
-- **Cambio de base**: dado $b>1$, todo entero positivo se escribe de forma única como $n=a_kb^k+\dots+a_1b+a_0$ con $0\le a_i<b$.
+- **Divisibilidad**: $b\mid a\iff\exists c\in\mathbb{Z}:\ a=b\cdot c$
+  - $b$ es divisor de $a$
+  - $a$ múltiplo de $b$.
+  - Propiedades:
+    - $a\mid a$
+    - $1\mid a$
+    - $a\mid 0$
+    - **Transitiva**: si $a\mid b$ y $a\mid c$ entonces $a\mid(b+c)$.
+- **División con resto**:
+  - $a=b\cdot c+r$, con $0\le r<|b|$.
+  - Cociente $c$ y resto $r$ son **únicos**.
+- **Cambio de base**:
+  - Dado $b>1$, todo entero positivo se escribe de forma única como $n=a_kb^k+\dots+a_1b+a_0$ con $0\le a_i<b$.
 
 ### Primos
 
-- $p\ne1$ es **primo** si sus únicos divisores son $\pm1,\pm p$; si no, es **compuesto**. Hay infinitos primos.
+- $p\ne1$ es **primo** si sus únicos divisores son $\pm1,\pm p$.
+- Todo entero no primo se llama **compuesto**.
+- Hay infinitos primos.
 - **Teorema Fundamental de la Aritmética**: todo entero distinto de $0,\pm1$ es producto finito de primos, y la factorización es única salvo el orden.
 
 ### MCD y MCM
 
-- $d=\text{mcd}(a,b)$ es el único $d>0$ tal que $d\mid a$, $d\mid b$ y todo divisor común de $a$ y $b$ divide a $d$. Por factorización: producto de los factores comunes con **menor** exponente.
+- $d=\text{mcd}(a,b)$
+  - $d$ es el único número $d>0$ tal que $d\mid a$, $d\mid b$ y todo divisor común de $a$ y $b$ divide a $d$.
+  - Por factorización: producto de los factores comunes con **menor** exponente.
 - **Algoritmo de Euclides**: se divide sucesivamente ($a=c_1b+r_1$, $b=c_2r_1+r_2,\dots$); **el último resto no nulo es el mcd**.
 - **Identidad de Bézout**: existen $m,n\in\mathbb{Z}$ con $\text{mcd}(a,b)=m\,a+n\,b$.
 - $a,b$ son **coprimos** si $\text{mcd}(a,b)=1$.
@@ -2690,27 +2733,55 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 ## Números racionales $\mathbb{Q}$
 
-- $\frac{a}{b}$ con $a,b\in\mathbb{Z}$, $b\neq0$. Representante canónico: **fracción irreducible**. $\mathbb{Z}\subset\mathbb{Q}$.
-- $\frac ab=\frac cd\iff ad=bc$. Orden: $\frac ab<\frac cd\iff ad<bc$ (con denominadores positivos).
-- $\frac ab+\frac cd=\frac{ad+bc}{bd}$, $\ \frac ab\cdot\frac cd=\frac{ac}{bd}$, inverso $\left(\frac ab\right)^{-1}=\frac ba$ si $a\ne0$. Todas las operaciones son cerradas.
+- $\frac{a}{b}$ con $a,b\in\mathbb{Z}$, $b\neq0$.
+- Representante canónico: **fracción irreducible**.
+- $\mathbb{Z}\subset\mathbb{Q}$.
+- **Igualdad**: $\frac ab=\frac cd\iff ad=bc$.
+- **Orden**: $\frac ab<\frac cd\iff ad<bc$ (con denominadores positivos).
+- **Suma**: $\frac ab+\frac cd=\frac{ad+bc}{bd}$
+- **Producto**: $\frac ab\cdot\frac cd=\frac{ac}{bd}$
+- **Inverso**: $\left(\frac ab\right)^{-1}=\frac ba$ si $a\ne0$.
+- Todas las operaciones son cerradas.
 - **Densidad**: entre dos racionales siempre hay otro (por ejemplo $\frac{x+y}{2}$).
 
 ## Números irracionales $\mathbb{I}$ y reales $\mathbb{R}$
 
-- **Irracional**: no se puede escribir como $\frac mn$ con $m,n\in\mathbb{Z}$ (ej.: $\sqrt2,\pi,e$).
-- $\mathbb{R}=\mathbb{Q}\cup\mathbb{I}$; con suma y producto forma un **cuerpo**. Restricciones: no se divide por $0$, no hay raíces pares de negativos ni logaritmos de negativos.
-- Racional $\pm$ irracional, racional no nulo $\times$ irracional, cociente racional no nulo / irracional e inverso de irracional **siempre** dan irracional. La suma o el producto de dos irracionales **no siempre** es irracional.
+- **Irracional**: no se puede escribir como $\frac{a}{b}$ con $a,b \in \mathbb{Z}$
+- Formalmente: $\mathbb{I}=\mathbb{R} - \mathbb{Q}$
+- Ejemplos: $\sqrt2,\pi,e$
+- Racional $\pm$ irracional = irracional.
+- Racional no nulo $\times$ irracional = irracional.
+- Racional no nulo / irracional no nulo = irracional.
+- Irracional / o $\times$ irracional = no necesariamente irracional: $\frac{\sqrt2}{\sqrt2}=1 \notin \mathbb{I}$
+
+## Números reales $\mathbb{R}$
+
+- $\mathbb{R}=\mathbb{Q}\cup\mathbb{I}$
+- Con la suma y el producto forma un **cuerpo**.
+- Restricciones: no se divide por $0$, no hay raíces pares de negativos ni logaritmos de negativos.
 
 ## Números complejos $\mathbb{C}$
 
-- $i^2=-1$. $\mathbb{C}=\{a+ib\mid a,b\in\mathbb{R}\}$ (forma binómica). $\text{Re}(z)=a$, $\text{Im}(z)=b$.
-- Igualdad: igual parte real e igual parte imaginaria. **Conjugado**: $\overline z=a-ib$.
-- **Suma**: $(a_1+a_2)+i(b_1+b_2)$. **Producto**: $(a_1a_2-b_1b_2)+i(a_1b_2+a_2b_1)$.
-- **Inverso**: $z^{-1}=\dfrac{\overline z}{z\overline z}=\dfrac{a-ib}{a^2+b^2}$. **Cociente**: $\frac{z_1}{z_2}=z_1\cdot z_2^{-1}$.
-- **Potencias de $i$**: $i^m=i^r$ con $r=m \bmod 4$ ($i^0=1,\ i^1=i,\ i^2=-1,\ i^3=-i$).
-- **Módulo**: $|z|=\sqrt{a^2+b^2}$. **Argumento**: ángulo $\theta$ con el eje real positivo ($\tan\theta=b/a$, convención $0\le\theta<2\pi$).
-- $a=|z|\cos\theta$, $b=|z|\sin\theta$.
-- **Formas**: trigonométrica $|z|(\cos\theta+i\sin\theta)$; exponencial $|z|e^{i\theta}$; polar $|z|_\theta$.
+- $\mathbb{C}=\{a+ib\mid a,b\in\mathbb{R}\}$ (forma binómica).
+- $\text{Re}(z)=a$
+- $\text{Im}(z)=b$.
+- Unidad imaginaria: $i^2=-1$.
+- $z_1 = z_2 \iff Re(z_1)=Re(z_2) \land Im(z_1)=Im(z_2)$.
+- **Conjugado**: $\overline z=a-ib$.
+- **Suma**: $(a_1+a_2)+i(b_1+b_2)$.
+- **Producto**: $(a_1a_2-b_1b_2)+i(a_1b_2+a_2b_1)$.
+- **Inverso**: $z^{-1}=\dfrac{\overline z}{z\overline z}=\dfrac{a-ib}{a^2+b^2}$.
+- **Cociente**: $\frac{z_1}{z_2}=z_1\cdot z_2^{-1}$.
+- **Potencias de $i$**:
+  - $i^0=1,\ i^1=i,\ i^2=-1,\ i^3=-i$.
+  - $i^m=i^r$ con $r=m \bmod 4$
+- **Módulo**: $|z|=\sqrt{a^2+b^2}$.
+- **Argumento**: ángulo $\theta$ con el eje real positivo ($\tan\theta=b/a$, convención $0\le\theta<2\pi$).
+  - $a=|z|\cos\theta$, $b=|z|\sin\theta$.
+- **Formas**:
+  - Trigonométrica: $|z|(\cos\theta+i\sin\theta)$
+  - Exponencial: $|z|e^{i\theta}$
+  - Polar: $|z|_\theta$.
 - **En forma exponencial**:
   - Producto: $|z_1||z_2|\,e^{i(\theta_1+\theta_2)}$
   - Cociente: $\frac{|z_1|}{|z_2|}\,e^{i(\theta_1-\theta_2)}$
@@ -2723,17 +2794,18 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 - **Relación $n$-aria** sobre $A_1,\dots,A_n$: subconjunto de $A_1\times\dots\times A_n$. (Las tablas de una base de datos relacional son relaciones $n$-arias.)
 - **Relación binaria** de $A$ en $B$: subconjunto de $A\times B$. Se escribe $xRy$ si $(x,y)\in R$.
-- **Dominio**: $Dom_R=\{x\in A\mid\exists y,\ (x,y)\in R\}$. **Imagen**: $Im_R=\{y\in B\mid\exists x,\ (x,y)\in R\}$.
+- **Dominio**: $Dom_R=\{x\in A\mid\exists y,\ (x,y)\in R\}$.
+- **Imagen**: $Im_R=\{y\in B\mid\exists x,\ (x,y)\in R\}$.
 - **Inversa**: $R^{-1}=\{(y,x)\mid(x,y)\in R\}$.
 - **Compuesta**: $S\circ R=\{(x,z)\mid\exists y:\ (x,y)\in R\ \wedge\ (y,z)\in S\}$.
 - **Matriz de una relación** (conjuntos finitos): $m_{ij}=1$ si $(a_i,b_j)\in R$, y $0$ si no.
 
 ## Propiedades de una relación $R$ sobre $A$ ($R\subset A\times A$)
 
-- **Reflexiva**: $\forall x,\ (x,x)\in R$.
-- **Simétrica**: $(x,y)\in R\Rightarrow(y,x)\in R$.
-- **Antisimétrica**: $(x,y)\in R\wedge(y,x)\in R\Rightarrow x=y$.
-- **Transitiva**: $(x,y)\in R\wedge(y,z)\in R\Rightarrow(x,z)\in R$.
+- **Reflexiva**: $\forall x,\ xRx$
+- **Simétrica**: $\forall x, y, \ xRy \Rightarrow yRx$
+- **Antisimétrica**: $\forall x, y, \ xRy \land yRx \Rightarrow x=y$
+- **Transitiva**: $\forall x, y, z, \ xRy \land yRz \Rightarrow xRz$
 - Las últimas tres son implicaciones: para refutarlas hay que hallar un contraejemplo donde el antecedente sea verdadero y el consecuente falso.
 
 ## Relaciones de orden
@@ -2751,16 +2823,33 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 ## Relaciones de equivalencia
 
 - **Equivalencia**: reflexiva + simétrica + transitiva.
-- **Clase de equivalencia** de $a$: $\overline a=R(a)=\{x\in A\mid xRa\}$. Se cumple $a\in\overline a$, y $\overline a=\overline b\iff aRb$.
+- **Clase de equivalencia** de $a$:
+  - $\overline a=R(a)=\{x\in A\mid xRa\}$.
+  - Se cumple $a\in\overline a$, y $\overline a=\overline b\iff aRb$.
 - **Conjunto cociente**: $A/R=\{\overline a\mid a\in A\}$.
-- **Partición** de $A$: familia de subconjuntos no vacíos, disjuntos dos a dos, cuya unión es $A$.
+- **Partición** de $A$:
+  - familia de subconjuntos no vacíos
+  - disjuntos dos a dos
+  - cuya unión es $A$.
 - Si $R$ es de equivalencia, $A/R$ es una partición de $A$; y toda partición define una relación de equivalencia ($aRb\iff a,b$ están en la misma parte).
 
 ## Congruencia
 
 - $a\equiv b \pmod m\iff m\mid(a-b)$, es decir, $a-b=k\,m$ para algún $k\in\mathbb{Z}$.
-- Es una **relación de equivalencia** en $\mathbb{Z}$; sus clases son las **clases de congruencia** $\overline x=\{y\mid y\equiv x \pmod m\}$.
-- Todo entero es congruente con su resto al dividir por $m$; dos enteros son congruentes $\iff$ tienen el mismo resto.
+- Es una **relación de equivalencia** en $\mathbb{Z}$:
+  - Sus clases son las **clases de congruencia** $\overline x=\{y\mid y\equiv x \pmod m\}$.
+- Todo entero es congruente con su resto al dividir por $m$.
+- Dos enteros son congruentes módulo $m$ $\iff$ tienen el mismo resto.
+
+## Resumen de tipos de relaciones
+
+| Relación      | Propiedades                                                     | Acrónimo mnemotécnico |
+| ------------- | --------------------------------------------------------------- | --------------------- |
+| Preorden      | reflexiva + transitiva                                          | RT                    |
+| Orden parcial | reflexiva + transitiva + antisimétrica                          | RTA                   |
+| Orden total   | reflexiva + transitiva + antisimétrica + todo par es comparable | RTA + C               |
+| Equivalencia  | reflexiva + transitiva + simétrica                              | RTS                   |
+| Congruencia   | relación de equivalencia en $\mathbb{Z}$                        | -                     |
 
 # 5.1. Estructuras algebraicas
 
@@ -2776,13 +2865,13 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 ## Tipos de estructuras
 
-| Estructura         | Condiciones sobre $(A,\ast)$          |
-| ------------------ | ------------------------------------- |
-| **Grupoide**       | $\ast$ binaria (cerrada)              |
-| **Semigrupo**      | grupoide + asociativa                 |
-| **Monoide**        | semigrupo + elemento neutro           |
-| **Grupo**          | monoide + todo elemento tiene inverso |
-| **Grupo abeliano** | grupo + conmutativa                   |
+| Estructura         | Condiciones sobre $(A,\ast)$                                                              |
+| ------------------ | ----------------------------------------------------------------------------------------- |
+| **Grupoide**       | $\ast$ binaria (cerrada)                                                                  |
+| **Semigrupo**      | $\ast$ binaria + asociativa                                                               |
+| **Monoide**        | $\ast$ binaria + asociativa + elemento neutro                                             |
+| **Grupo**          | $\ast$ binaria + asociativa + elemento neutro + todo elemento tiene inverso               |
+| **Grupo abeliano** | $\ast$ binaria + asociativa + conmutativa + elemento neutro + todo elemento tiene inverso |
 
 (Si además $\ast$ es conmutativa: semigrupo/monoide **conmutativo**.)
 
@@ -2796,8 +2885,14 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 ## Grupos
 
-- **Grupo** $(G,\ast)$: asociatividad + neutro + inverso. Notación multiplicativa ($\cdot$, $1$, $a^{-1}$) o aditiva ($+$, $0$, $-a$).
-- **Propiedades**: neutro único; inverso único; cancelativas; $(a^{-1})^{-1}=a$; $(a\ast b)^{-1}=b^{-1}\ast a^{-1}$.
+- **Grupo** $(G,\ast)$:
+  - asociatividad + neutro + inverso.
+  - Notación multiplicativa ($\cdot$, $1$, $a^{-1}$) o aditiva ($+$, $0$, $-a$).
+- **Propiedades**:
+  - neutro único
+  - inverso único
+  - cancelativas; $(a^{-1})^{-1}=a$
+  - $(a\ast b)^{-1}=b^{-1}\ast a^{-1}$.
 - **Exponentes**: $a^{-n}=(a^{-1})^n=(a^n)^{-1}$, $a^0=e$.
 - **Producto de grupos**: $G_1\times\dots\times G_m$ es grupo con la operación coordenada a coordenada.
 - **Grupo cíclico**: existe un **generador** $a$ tal que todo $b\in G$ es $a^k$ con $k\in\mathbb{Z}$; se escribe $G=\langle a\rangle$. **Todo grupo cíclico es abeliano.** Ej.: $(\mathbb{Z},+)=\langle1\rangle$.
@@ -2806,8 +2901,13 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 ## Subgrupos
 
 - $(H,\ast)$ es **subgrupo** de $(G,\ast)$ si $H\subset G$ y $(H,\ast)$ es un grupo (con la **misma** operación).
-- **Criterio 1**: $e\in H$; $a,b\in H\Rightarrow a\ast b\in H$; $a\in H\Rightarrow a^{-1}\in H$.
-- **Criterio 2 (conciso)**: $e\in H$ y $a,b\in H\Rightarrow a\ast b^{-1}\in H$.
+- **Criterio 1**:
+  - $e\in H$
+  - $a,b\in H\Rightarrow a\ast b\in H$
+  - $a\in H\Rightarrow a^{-1}\in H$.
+- **Criterio 2 (conciso)**:
+  - $e\in H$
+  - $a,b\in H\Rightarrow a\ast b^{-1}\in H$.
 - Todo subgrupo de un grupo cíclico es cíclico.
 
 # 5.2. Aritmética modular
@@ -2830,24 +2930,48 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 # 5.3. Morfismos
 
+- Recordatorio de tipos de funciones con $f : A\to B$:
+  - Inyectiva: no puede ocurrir que dos elementos distintos de $A$ se mapeen al mismo elemento de $B$.
+  - Sobreyectiva: no existe elemento de $B$ que no sea alcanzado por $f$.
+  - Biyectiva: inyectiva y sobreyectiva.
 - **Morfismo de grupos** $f:(G,\ast)\to(H,\otimes)$: $f(a\ast b)=f(a)\otimes f(b)$ para todo $a,b\in G$ (respeta las operaciones).
   - **Monomorfismo**: morfismo inyectivo.
   - **Epimorfismo**: morfismo sobreyectivo.
   - **Isomorfismo**: morfismo biyectivo.
 - Ejemplo: $f(x)=e^x$ es morfismo de $(\mathbb{R},+)$ en $(\mathbb{R}^+,\cdot)$, porque $e^{x+y}=e^x e^y$.
 - **Propiedades**: $f(e_G)=e_H$ y $f(a^{-1})=(f(a))^{-1}$.
-- **Núcleo**: $Nu(f)=\{a\in G\mid f(a)=e_H\}$. **Imagen**: $Im(f)=\{b\in H\mid\exists a\in G,\ f(a)=b\}$.
-- $Nu(f)$ es **subgrupo** de $G$ e $Im(f)$ es **subgrupo** de $H$.
+- **Núcleo**: $Nu(f)=\{a\in G\mid f(a)=e_H\}$
+- **Imagen**: $Im(f)=\{b\in H\mid\exists a\in G,\ f(a)=b\}$.
+- $Nu(f)$ es **subgrupo** de $G$
+- $Im(f)$ es **subgrupo** de $H$.
 
 # 6. Álgebra lineal
 
 ## Espacio vectorial
 
-- Un **espacio vectorial** sobre un cuerpo $K$ es $(V,+,\cdot)$ con $V\neq\emptyset$, una suma interna y un producto por escalar (operación externa), ambos **cerrados**.
-- **Axiomas de la suma**: conmutativa, asociativa, neutro $0$, opuesto $-v$.
-- **Axiomas del producto por escalar**: $(\alpha\beta)v=\alpha(\beta v)$; $(\alpha+\beta)v=\alpha v+\beta v$; $\alpha(u+v)=\alpha u+\alpha v$; $1\cdot v=v$.
-- Ejemplos: $\mathbb{R}^n$; polinomios de grado $\le n$ ($\mathcal P^n$); matrices $M_{m\times n}(\mathbb{R})$.
-- **Teorema de la nulidad**: $\alpha\cdot0=0$; $0\cdot v=0$; $\alpha v=0\Rightarrow\alpha=0\vee v=0$; $(-1)v=-v$.
+- Un **espacio vectorial** sobre un cuerpo $K$ es $(V,+,\cdot)$ con:
+  - $V\neq\emptyset$
+  - una suma interna cerrada
+  - un producto por escalar cerrado (operación externa)
+- **Axiomas de la suma**:
+  - conmutativa
+  - asociativa
+  - neutro $0$
+  - opuesto $-v$.
+- **Axiomas del producto por escalar**:
+  - $(\alpha\beta)v=\alpha(\beta v)$
+  - $(\alpha+\beta)v=\alpha v+\beta v$
+  - $\alpha(u+v)=\alpha u+\alpha v$
+  - $1\cdot v=v$.
+- Ejemplos:
+  - $\mathbb{R}^n$
+  - polinomios de grado $\le n$ ($\mathcal P^n$)
+  - matrices $M_{m\times n}(\mathbb{R})$.
+- Propiedades:
+  - $\alpha\cdot0=0$
+  - $0\cdot v=0$
+  - $\alpha v=0\Rightarrow\alpha=0\vee v=0$
+  - $(-1)v=-v$.
 
 ## Subespacio vectorial
 
@@ -2879,9 +3003,15 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 - $L:V\to W$ es **lineal** si:
   1. $L(u+v)=L(u)+L(v)$.
   2. $L(\alpha v)=\alpha L(v)$.
-- **Propiedades**: $L(0_V)=0_W$; $L(-v)=-L(v)$; $L(\sum c_iv_i)=\sum c_iL(v_i)$. (Si una función falla alguna, no es lineal; cumplirlas **no** alcanza para probar que lo es: hay que probar las dos de la definición.)
-- **Núcleo**: $Nu(L)=\{v\in V\mid L(v)=0_W\}$. **Imagen**: $Im(L)=\{w\in W\mid\exists v,\ L(v)=w\}$.
-- $Nu(L)$ es subespacio de $V$; $Im(L)$ es subespacio de $W$.
+- **Propiedades**:
+  - $L(0_V)=0_W$
+  - $L(-v)=-L(v)$
+  - $L(\sum c_iv_i)=\sum c_iL(v_i)$.
+  - Si una función falla alguna, no es lineal; cumplirlas **no** alcanza para probar que lo es: hay que probar las dos de la definición.
+- **Núcleo**: $Nu(L)=\{v\in V\mid L(v)=0_W\}$
+- **Imagen**: $Im(L)=\{w\in W\mid\exists v,\ L(v)=w\}$.
+- $Nu(L)$ es subespacio de $V$
+- $Im(L)$ es subespacio de $W$.
 - **Teorema de la dimensión**: $\dim V=\dim Nu(L)+\dim Im(L)$.
 - Una transformación lineal **inyectiva** conserva la independencia lineal; una **sobreyectiva** tiene $Im(L)=W$.
 - **Determinación**: si $B=\{v_1,\dots,v_n\}$ es base de $V$, $L$ queda completamente determinada por $L(v_1),\dots,L(v_n)$.

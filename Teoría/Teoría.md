@@ -319,6 +319,7 @@
   - [Derivadas parciales](#derivadas-parciales-1)
   - [Plano tangente y linealización](#plano-tangente-y-linealización)
   - [Diferenciabilidad](#diferenciabilidad-1)
+  - [Análisis de diferenciabilidad en todo el dominio](#análisis-de-diferenciabilidad-en-todo-el-dominio)
   - [Gradiente y derivada direccional](#gradiente-y-derivada-direccional)
   - [Extremos](#extremos)
 - [3. Teoría de números](#3-teoría-de-números-1)
@@ -2674,6 +2675,24 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 - Que una función sea continua en un punto no implica que sea diferenciable en ese punto.
 - Si existen $f_x, f_y$ y son **continuas** en un entorno del punto $\Rightarrow$ $f$ es diferenciable. Simplemente que existan en el punto no alcanza.
 - Suma, resta, producto por escalar, producto y cociente (con denominador $\neq 0$) de funciones diferenciables resulta en funciones diferenciables.
+
+## Análisis de diferenciabilidad en todo el dominio
+
+- En general, debemos intentar descartar la diferenciabilidad identificando puntos potencialmente problemáticos de la función, como divisiones por cero, raíces cuadradas de números negativos, logaritmos de números no positivos, funciones definidas por partes, valores absolutos, etc.
+
+- Primero, verificar la continuidad de la función en los puntos problemáticos.
+  - Si la función no es continua en un punto, entonces no es diferenciable allí.
+  - Si es continua, no podemos afirmar que sea diferenciable.
+- Segundo, verificar si las derivadas parciales existen en los puntos problemáticos.
+  - Si alguna derivada parcial no existe, entonces la función no es diferenciable allí.
+  - Si ambas existen, no podemos afirmar que sea diferenciable.
+- Tercero, intentar aplicar el criterio suficiente de diferenciabilidad:
+  - Si las derivadas parciales existen en un entorno del punto y son continuas en él, entonces la función es diferenciable en ese punto.
+  - Si no se cumple este criterio, no podemos sacar conclusiones.
+- Cuarto, utilizar la definición formal de diferenciabilidad en los puntos donde todavía no pudimos determinarla.
+  - Si el límite correspondiente existe y vale cero, la función es diferenciable en ese punto.
+  - Si no existe o no vale cero, no es diferenciable allí.
+- Finalmente, expresamos con notación de conjuntos los puntos donde la función es diferenciable. Por ejemplo, si la función es diferenciable en todo el dominio excepto en el origen, escribimos $D(f) = \mathbb{R}^2 - \lbrace (0, 0) \rbrace$.
 
 ## Gradiente y derivada direccional
 

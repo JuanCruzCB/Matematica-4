@@ -2802,10 +2802,13 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 ## Propiedades de una relación $R$ sobre $A$ ($R\subset A\times A$)
 
-- **Reflexiva**: $\forall x,\ xRx$
-- **Simétrica**: $\forall x, y, \ xRy \Rightarrow yRx$
-- **Antisimétrica**: $\forall x, y, \ xRy \land yRx \Rightarrow x=y$
-- **Transitiva**: $\forall x, y, z, \ xRy \land yRz \Rightarrow xRz$
+| Propiedad     | Definición                                               |
+| ------------- | -------------------------------------------------------- |
+| Reflexiva     | $\forall x \in A, \ xRx$                                 |
+| Simétrica     | $\forall x, y \in A, \ xRy \Rightarrow yRx$              |
+| Antisimétrica | $\forall x, y \in A, \ xRy \land yRx \Rightarrow x=y$    |
+| Transitiva    | $\forall x, y, z \in A, \ xRy \land yRz \Rightarrow xRz$ |
+
 - Las últimas tres son implicaciones: para refutarlas hay que hallar un contraejemplo donde el antecedente sea verdadero y el consecuente falso.
 
 ## Relaciones de orden
@@ -2887,13 +2890,13 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 - **Grupo** $(G,\ast)$:
   - asociatividad + neutro + inverso.
-  - Notación multiplicativa ($\cdot$, $1$, $a^{-1}$) o aditiva ($+$, $0$, $-a$).
+  - Notación multiplicativa ($\cdot$, $1$, $a^{-1}$) o aditiva ($+$, $0$, $-a$)
 - **Propiedades**:
-  - neutro único
-  - inverso único
-  - cancelativas; $(a^{-1})^{-1}=a$
-  - $(a\ast b)^{-1}=b^{-1}\ast a^{-1}$.
-- **Exponentes**: $a^{-n}=(a^{-1})^n=(a^n)^{-1}$, $a^0=e$.
+  - Elemento neutro único
+  - Elemento inverso único
+  - Cancelativas $(a^{-1})^{-1}=a$
+  - $(a\ast b)^{-1}=b^{-1}\ast a^{-1}$
+- **Exponentes**: $a^{-n}=(a^{-1})^n=(a^n)^{-1}$, $a^0=e$
 - **Producto de grupos**: $G_1\times\dots\times G_m$ es grupo con la operación coordenada a coordenada.
 - **Grupo cíclico**: existe un **generador** $a$ tal que todo $b\in G$ es $a^k$ con $k\in\mathbb{Z}$; se escribe $G=\langle a\rangle$. **Todo grupo cíclico es abeliano.** Ej.: $(\mathbb{Z},+)=\langle1\rangle$.
 - **Orden de un elemento**: $o(a)=\min\{k\in\mathbb{N}\mid a^k=e\}$. Si $G$ es cíclico de orden $m$: $G=\{e,a,\dots,a^{m-1}\}$.
@@ -2904,10 +2907,10 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 - **Criterio 1**:
   - $e\in H$
   - $a,b\in H\Rightarrow a\ast b\in H$
-  - $a\in H\Rightarrow a^{-1}\in H$.
+  - $a\in H\Rightarrow a^{-1}\in H$
 - **Criterio 2 (conciso)**:
   - $e\in H$
-  - $a,b\in H\Rightarrow a\ast b^{-1}\in H$.
+  - $a,b\in H\Rightarrow a\ast b^{-1}\in H$
 - Todo subgrupo de un grupo cíclico es cíclico.
 
 # 5.2. Aritmética modular
@@ -2935,15 +2938,15 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
   - Sobreyectiva: no existe elemento de $B$ que no sea alcanzado por $f$.
   - Biyectiva: inyectiva y sobreyectiva.
 - **Morfismo de grupos** $f:(G,\ast)\to(H,\otimes)$: $f(a\ast b)=f(a)\otimes f(b)$ para todo $a,b\in G$ (respeta las operaciones).
-  - **Monomorfismo**: morfismo inyectivo.
-  - **Epimorfismo**: morfismo sobreyectivo.
-  - **Isomorfismo**: morfismo biyectivo.
+  - Un morfismo inyectivo es denominado **monomorfismo**.
+  - Un morfismo sobreyectivo es denominado **epimorfismo**.
+  - Un morfismo biyectivo es denominado **isomorfismo**.
 - Ejemplo: $f(x)=e^x$ es morfismo de $(\mathbb{R},+)$ en $(\mathbb{R}^+,\cdot)$, porque $e^{x+y}=e^x e^y$.
-- **Propiedades**: $f(e_G)=e_H$ y $f(a^{-1})=(f(a))^{-1}$.
+- **Propiedades**: $f(e_G)=e_H$ y $f(a^{-1})=(f(a))^{-1}$
 - **Núcleo**: $Nu(f)=\{a\in G\mid f(a)=e_H\}$
-- **Imagen**: $Im(f)=\{b\in H\mid\exists a\in G,\ f(a)=b\}$.
+- **Imagen**: $Im(f)=\{b\in H\mid\exists a\in G,\ f(a)=b\}$
 - $Nu(f)$ es **subgrupo** de $G$
-- $Im(f)$ es **subgrupo** de $H$.
+- $Im(f)$ es **subgrupo** de $H$
 
 # 6. Álgebra lineal
 
@@ -2951,34 +2954,35 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 
 - Un **espacio vectorial** sobre un cuerpo $K$ es $(V,+,\cdot)$ con:
   - $V\neq\emptyset$
-  - una suma interna cerrada
-  - un producto por escalar cerrado (operación externa)
+  - Una suma interna cerrada
+  - Un producto por escalar cerrado
 - **Axiomas de la suma**:
-  - conmutativa
-  - asociativa
-  - neutro $0$
-  - opuesto $-v$.
+  - Conmutativa
+  - Asociativa
+  - Elemento neutro $0$
+  - Elemento opuesto $-v$.
 - **Axiomas del producto por escalar**:
   - $(\alpha\beta)v=\alpha(\beta v)$
   - $(\alpha+\beta)v=\alpha v+\beta v$
   - $\alpha(u+v)=\alpha u+\alpha v$
-  - $1\cdot v=v$.
+  - $1 \cdot v = v$
 - Ejemplos:
   - $\mathbb{R}^n$
-  - polinomios de grado $\le n$ ($\mathcal P^n$)
-  - matrices $M_{m\times n}(\mathbb{R})$.
+  - Polinomios de grado $\le n$ ($\mathcal P^n$)
+  - Matrices $M_{m\times n}(\mathbb{R})$
 - Propiedades:
   - $\alpha\cdot0=0$
   - $0\cdot v=0$
   - $\alpha v=0\Rightarrow\alpha=0\vee v=0$
-  - $(-1)v=-v$.
+  - $(-1)v=-v$
 
 ## Subespacio vectorial
 
-- $S\subset V$ es **subespacio** si es espacio vectorial con las mismas operaciones. Basta verificar:
-  1. $S\neq\emptyset$ (en la práctica, $0\in S$).
-  2. $u,v\in S\Rightarrow u+v\in S$.
-  3. $v\in S,\ \alpha\in K\Rightarrow\alpha v\in S$.
+- $S$ es un **subespacio vectorial** de $V$ si es un espacio vectorial con las mismas operaciones. Basta verificar:
+  1. $S\neq\emptyset$ (en la práctica, $0_S \in S$)
+  2. $S \subset V$
+  3. $u,v\in S\Rightarrow u+v\in S$
+  4. $v\in S,\ \alpha\in K\Rightarrow\alpha v\in S$
 
 ## Combinación lineal y generadores
 
@@ -2994,25 +2998,25 @@ Hallar $L : \mathbb{R}^3 \to \mathbb{R}^2$ sabiendo que:
 ## Base y dimensión
 
 - **Base** de $V$: conjunto **linealmente independiente** que **genera** $V$ (generador minimal).
-- Si $B$ es base con $n$ vectores, todo conjunto de $m>n$ vectores es linealmente dependiente. **Todas las bases tienen la misma cantidad de vectores.**
+  - Si $B$ es base con $n$ vectores, todo conjunto de $m>n$ vectores es linealmente dependiente. **Todas las bases tienen la misma cantidad de vectores.**
 - **Dimensión**: $\dim(V)=n$ si una base tiene $n$ vectores. $\dim\{0\}=0$. Es de dimensión **finita** si tiene un generador finito.
-- Si $\dim V=n$: cualquier conjunto de $n$ vectores LI genera $V$, y cualquier conjunto de $n$ generadores es LI. **Basta probar una de las dos condiciones.**
+  - Si $\dim V = n$: cualquier conjunto de $n$ vectores LI genera $V$, y cualquier conjunto de $n$ generadores es LI. **Basta probar una de las dos condiciones.**
 
 ## Transformaciones lineales
 
-- $L:V\to W$ es **lineal** si:
-  1. $L(u+v)=L(u)+L(v)$.
-  2. $L(\alpha v)=\alpha L(v)$.
+- $L : V \to W$ es **lineal** si:
+  1. $L(u + v) = L(u) + L(v)$
+  2. $L(\alpha v) = \alpha L(v)$
 - **Propiedades**:
-  - $L(0_V)=0_W$
-  - $L(-v)=-L(v)$
-  - $L(\sum c_iv_i)=\sum c_iL(v_i)$.
+  - $L(0_V) = 0_W$
+  - $L(-v) = -L(v)$
+  - $L(\sum c_i v_i) = \sum c_i L(v_i)$
   - Si una función falla alguna, no es lineal; cumplirlas **no** alcanza para probar que lo es: hay que probar las dos de la definición.
 - **Núcleo**: $Nu(L)=\{v\in V\mid L(v)=0_W\}$
-- **Imagen**: $Im(L)=\{w\in W\mid\exists v,\ L(v)=w\}$.
-- $Nu(L)$ es subespacio de $V$
-- $Im(L)$ es subespacio de $W$.
-- **Teorema de la dimensión**: $\dim V=\dim Nu(L)+\dim Im(L)$.
+  - $Nu(L)$ es subespacio de $V$
+- **Imagen**: $Im(L)=\{w\in W\mid\exists v,\ L(v)=w\}$
+  - $Im(L)$ es subespacio de $W$.
+- **Teorema de la dimensión**: $\dim V=\dim Nu(L)+\dim Im(L)$
 - Una transformación lineal **inyectiva** conserva la independencia lineal; una **sobreyectiva** tiene $Im(L)=W$.
 - **Determinación**: si $B=\{v_1,\dots,v_n\}$ es base de $V$, $L$ queda completamente determinada por $L(v_1),\dots,L(v_n)$.
 - **Representación matricial** $[L]_{B_VB_W}$ (con $\dim V=n$, $\dim W=m$): la matriz de $m\times n$ cuya columna $j$ son las coordenadas de $L(v_j)$ en la base $B_W$.

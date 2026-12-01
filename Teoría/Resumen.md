@@ -1,0 +1,118 @@
+- **Límite**: si dos caminos dan valores distintos, el límite no existe. Un camino puede ser $x = y$, o fijar $y = 0$, etc.
+- **Coordenadas polares**:
+  - $x = r \cos(\theta)$
+  - $y = r \sin(\theta)$
+  - $\lim_{(x,y) \to (0,0)} f(x,y) = \lim_{r \to 0} f(r \cos(\theta), r \sin(\theta))$
+  - $\cos^2(\theta) + \sin^2(\theta) = 1$
+- **Continuidad**: $f$ es continua en $(x_0, y_0)$ si:
+  - $f(x_0, y_0)$ está definida
+  - $\lim_{(x,y) \to (x_0, y_0)} f(x,y)$ existe
+  - $\lim_{(x,y) \to (x_0, y_0)} f(x,y) = f(x_0, y_0)$
+- **Derivadas parciales**:
+  - $f_x = \frac{f(x_0 + h, y_0) - f(x_0, y_0)}{h}$
+  - $f_y = \frac{f(x_0, y_0 + h) - f(x_0, y_0)}{h}$
+  - $f_{xy} = \frac{f_x(x_0, y_0 + h) - f_x(x_0, y_0)}{h}$
+  - $f_{yx} = \frac{f_y(x_0 + h, y_0) - f_y(x_0, y_0)}{h}$
+  - $f_{xx} = \frac{f_x(x_0 + h, y_0) - f_x(x_0, y_0)}{h}$
+  - $f_{yy} = \frac{f_y(x_0, y_0 + h) - f_y(x_0, y_0)}{h}$
+- **Plano tangente**: $z = f(x_0, y_0) + f_x(x_0, y_0)(x - x_0) + f_y(x_0, y_0)(y - y_0)$
+- **Diferenciabilidad**: $f$ es diferenciable en $(x_0, y_0)$ si:
+  - $\lim_{(x,y) \to (x_0, y_0)} \frac{f(x,y) - [f(x_0, y_0) + f_x(x_0, y_0)(x - x_0) + f_y(x_0, y_0)(y - y_0)]}{\sqrt{(x - x_0)^2 + (y - y_0)^2}} = 0$
+  - $f$ es diferenciable en $(x_0, y_0)$ si $f_x$ y $f_y$ existen y además son continuas en un entorno de $(x_0, y_0)$.
+  - En palabras: una función es diferenciable en un punto si su plano tangente es un buen aproximante de la función cerca de ese punto.
+- **Gradiente**: $\nabla f(x,y) = (f_x(x,y), f_y(x,y))$
+- **Derivada direccional**: $\nabla f(x,y) \cdot v$, donde $v$ es un vector unitario en la dirección de derivación.
+- **Punto crítico**: un punto $(x_0, y_0)$ es crítico si $f_x(x_0, y_0) = 0$ y $f_y(x_0, y_0) = 0$.
+- **Máximos y mínimos**:
+  - Si $f_{xx} f_{yy} - (f_{xy})^2 > 0$ y $f_{xx} > 0$ → mínimo local.
+  - Si $f_{xx} f_{yy} - (f_{xy})^2 > 0$ y $f_{xx} < 0$ → máximo local.
+  - Si $f_{xx} f_{yy} - (f_{xy})^2 < 0$ → punto silla.
+  - Si $f_{xx} f_{yy} - (f_{xy})^2 = 0$ → no se puede determinar.
+- **Divisibilidad**: $a \mid b \Leftrightarrow b = a \cdot k$, con $k \in \mathbb{Z}$
+  - $a$ es divisor de $b$.
+  - $b$ es múltiplo de $a$.
+- **Expresión alterna de números enteros**: $a = b \cdot c + r$, con $0 \leq r < |b|$ y $a, b, c, r \in \mathbb{Z}$.
+- **Números primos**: $p$ es primo si $p > 1$ y sus únicos divisores positivos son $\pm 1$ y $\pm p$.
+- **MCD**: $d = MCD(a, b)$ si $d > 0$, $d \mid a$, $d \mid b$.
+- **Bezout**: $d = MCD(a, b) \Leftrightarrow \exists m, n \in \mathbb{Z} : d = am + bn$
+- **Complejos**:
+  - $i^2 = -1$
+  - $z = a + bi$, con $a, b \in \mathbb{R}$
+  - $\overline{z} = a - bi$
+  - $|z| = \sqrt{a^2 + b^2}$
+  - $z^{-1} = \frac{\overline{z}}{|z|^2}$
+  - $\frac{z_1}{z_2} = \frac{z_1 \overline{z_2}}{z_2 \overline{z_2}}$
+- **Relaciones**:
+  - Reflexividad: $\forall x \in A, xRx$
+  - Simetría: $\forall x, y \in A, xRy \Rightarrow yRx$
+  - Antisimetría: $\forall x, y \in A, xRy \wedge yRx \Rightarrow x = y$
+  - Transitividad: $\forall x, y, z \in A, xRy \wedge yRz \Rightarrow xRz$
+- **Tipos de relaciones**:
+  - Preorden: reflexiva y transitiva.
+  - Orden parcial: reflexiva, transitiva y antisimétrica. No todos los elementos son comparables.
+  - Orden total: reflexiva, transitiva y antisimétrica. Todos los elementos son comparables.
+  - Equivalencia: reflexiva, transitiva y simétrica.
+- **Partición de un conjunto**: Serie de subconjuntos que cumplen:
+  - Ninguno es vacío.
+  - Ninguno de los subconjuntos tiene elementos en común.
+  - La unión de todos es el conjunto original.
+- **Congruencia**: $a \equiv_m b \Leftrightarrow m \mid (a - b) \Leftrightarrow (a - b) = m \cdot k$, con $k \in \mathbb{Z}$.
+  - Dos enteros son congruentes módulo $m$ si solo si tienen el mismo resto al ser divididos por $m$.
+- **Estructuras algebraicas**:
+  - Conmutatitivad: $\forall a, b \in A, a * b = b * a$
+  - Asociatividad: $\forall a, b, c \in A, (a * b) * c = a * (b * c)$
+  - Elemento neutro: $\exists e \in A : \forall a \in A, a * e = e * a = a$
+  - Elemento inverso: $\forall a \in A, \exists a^{-1} \in A : a * a^{-1} = a^{-1} * a = e$
+  - Si todos los elementos tienen inverso, se cumple la propiedad cancelativa: $\forall a, b, c \in A, a * b = a * c \Rightarrow b = c$.
+- **Tipos de estructuras**:
+  - Grupoide: operación binaria cerrada.
+  - Semigrupo: operación binaria cerrada y asociativa.
+  - Monoide: operación binaria cerrada, asociativa y con elemento neutro.
+  - Grupo: operación binaria cerrada, asociativa, con elemento neutro y con elemento inverso para cada elemento.
+  - Grupo abeliano: operación binaria cerrada, asociativa, con elemento neutro, con elemento inverso para cada elemento y conmutativa.
+- **Grupo cíclico**: existe un elemento generador $a$ tal que $\forall b \in G, \exists n \in \mathbb{Z} : b = a^n$.
+- **Morfismos**: $f : (G, \ast) \to (H, \circ)$ tal que $f(a \ast b) = f(a) \circ f(b)$
+  - Un morfismo inyectivo es aquel que cumple $f(a) = f(b) \Rightarrow a = b$.
+  - Un morfismo sobreyectivo es aquel que cumple $\forall h \in H, \exists g \in G : f(g) = h$.
+  - Un morfismo biyectivo es aquel que es inyectivo y sobreyectivo.
+  - $f(e_G) = e_H$
+  - $f(a^{-1}) = f(a)^{-1}$
+  - $Nu(f) = \lbrace g \in G : f(g) = e_H \rbrace$ es un subgrupo de $G$.
+  - $Im(f) = \lbrace h \in H : \exists g \in G : f(g) = h \rbrace$ es un subgrupo de $H$.
+- **Espacio vectorial**: conjunto $V \neq \emptyset$ con una operación de suma y una operación de multiplicación por un escalar, que satisfacen ciertas propiedades.
+  - **Propiedades de la suma**:
+    - Cerrada: $\forall u, v \in V, u + v \in V$
+    - Conmutativa: $u + v = v + u$
+    - Asociativa: $(u + v) + w = u + (v + w)$
+    - Elemento neutro: $\exists 0 \in V : u + 0 = 0 + u = u$
+    - Elemento inverso: $\forall u \in V, \exists -u \in V : u + (-u) = (-u) + u = 0$
+  - **Propiedades de la multiplicación por un escalar**:
+    - Cerrada: $\forall \alpha \in \mathbb{R}, \forall v \in V, \alpha v \in V$
+    - Distributiva respecto a la suma de vectores: $\alpha(v + u) = \alpha v + \alpha u$
+    - Distributiva respecto a la suma de escalares: $(\alpha + \beta)v = \alpha v + \beta v$
+    - Asociativa: $\alpha(\beta v) = (\alpha \beta)v$
+    - Elemento neutro: $1v = v$
+- **Subespacio vectorial**: un subconjunto $W \subseteq V$ que es un espacio vectorial con las mismas operaciones de $V$.
+  - $W \neq \emptyset$
+  - $W \subseteq V$
+  - Cerrado bajo suma: $\forall u, v \in W, u + v \in W$
+  - Cerrado bajo multiplicación por un escalar: $\forall \alpha \in \mathbb{R}, \forall v \in W, \alpha v \in W$
+- **Combinación lineal**: dado un conjunto de vectores $\lbrace v_1, v_2, \ldots, v_n \rbrace \subseteq V$, una combinación lineal es un vector $v = \alpha_1 v_1 + \alpha_2 v_2 + \ldots + \alpha_n v_n$, con $\alpha_i \in \mathbb{R}$.
+- **$gen(S)$**: conjunto de todas las combinaciones lineales de los vectores en $S$. Es un subespacio vectorial de $V$.
+- **Independencia lineal**: un conjunto de vectores $\lbrace v_1, v_2, \ldots, v_n \rbrace$ es linealmente independiente si la única combinación lineal que da el vector cero es la trivial: $\alpha_1 v_1 + \alpha_2 v_2 + \ldots + \alpha_n v_n = 0 \Rightarrow \alpha_1 = \alpha_2 = \ldots = \alpha_n = 0$.
+- **Base**: un conjunto de vectores $\lbrace v_1, v_2, \ldots, v_n \rbrace$ es una base de $V$ si:
+  - Es linealmente independiente.
+  - Genera $V$: $gen(\lbrace v_1, v_2, \ldots, v_n \rbrace) = V$.
+- **Dimensión**:
+  - La dimensión de $V$ es $n$ si una base de $V$ tiene $n$ vectores.
+  - $dim(0) = 0$
+  - $dim(\mathbb{R}^n) = n$
+- **Transformación lineal**: una función $L : V \to W$ entre espacios vectoriales que cumple:
+  - $L(u + v) = L(u) + L(v)$
+  - $L(\alpha v) = \alpha L(v)$
+  - $Nu(L) = \lbrace v \in V : L(v) = 0_W \rbrace$. Es un subespacio vectorial de $V$.
+  - $Im(L) = \lbrace w \in W : \exists v \in V : L(v) = w \rbrace$. Es un subespacio vectorial de $W$.
+  - Teorema de la dimensión: $dim(V) = dim(Nu(L)) + dim(Im(L))$.
+  - Una TL inyectiva conserva la independencia lineal: si $\lbrace v_1, v_2, \ldots, v_n \rbrace$ es linealmente independiente en $V$, entonces $\lbrace L(v_1), L(v_2), \ldots, L(v_n) \rbrace$ es linealmente independiente en $W$.
+  - Una TL sobreyectiva tiene $Im(L) = W$.
+  - Si $B = \lbrace v_1, v_2, \ldots, v_n \rbrace$ es una base de $V$, entonces $L$ queda totalmente determinada por $L(v_1), L(v_2), \ldots, L(v_n)$.

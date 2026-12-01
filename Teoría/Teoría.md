@@ -1930,16 +1930,16 @@ Dado un número complejo $z = a + ib$, se define la **parte real** de $z$ como $
 
 #### Definición
 
-- Dados $a, b, m \in \mathbb{Z}$, se dice que $a$ es congruente con $b$ módulo $m$, denotado como $a \equiv b \mod m$, si y solo si $m \mid (a - b)$, es decir, existe $k \in \mathbb{Z}$ tal que $a - b = k \cdot m$.
+- Dados $a, b, m \in \mathbb{Z}$, se dice que $a$ es congruente con $b$ módulo $m$, denotado como $a \equiv_m b$, si y solo si $m \mid (a - b)$, es decir, existe $k \in \mathbb{Z}$ tal que $a - b = k \cdot m$.
 - Ejemplo:
-  - $4 \equiv 10 \mod 3$
+  - $4 \equiv_3 10$
   - $3 \mid (4 - 10)$
   - $4 - 10 = k \cdot 3$
   - $-6 = k \cdot 3$
   - $k = -2$
 - La relación de congruencia módulo $m$ es una relación de equivalencia en $\mathbb{Z}$.
 - Como la relación de congruencia es una relación de equivalencia en $\mathbb{Z}$, determina una partición del conjunto de los enteros $\mathbb{Z}$ en clases de equivalencia. Cada una de estas clases se denomina clase de congruencia módulo $m$.
-- La clase de congruencia módulo $m$ de un entero $x$ es el conjunto $\overline{x} = \lbrace y \in \mathbb{Z} \mid y \equiv x \mod m \rbrace$.
+- La clase de congruencia módulo $m$ de un entero $x$ es el conjunto $\overline{x} = \lbrace y \in \mathbb{Z} \mid y \equiv_m x \rbrace$.
 - Esto permite agrupar a los enteros en familias disjuntas de manera que dos enteros son congruentes módulo $m$ si y solo si pertenecen a la misma clase de congruencia.
 - Todo numero entero es congruente módulo $m$ con su resto en la división por $m$.
 - Dos enteros son congruentes módulo $m$ si y solo si tienen el mismo resto en la división por $m$.
@@ -2130,20 +2130,20 @@ Dada una operación binaria $\ast$ sobre un conjunto $A$, se pueden definir las 
     - El valor elegido al inicio es la clase de congruencia en sí
     - El escalar de la ecuación es el incremento por el cual se obtiene cada elemento de la clase de congruencia
     - El resto de la ecuación es el primer elemento de la clase de congruencia
-  - $\overline{2} = \lbrace a \in \mathbb{Z} \mid a \equiv 2 \mod 3 \rbrace = \lbrace 2, 5, 8, 11, \ldots \rbrace$
+  - $\overline{2} = \lbrace a \in \mathbb{Z} \mid a \equiv_3 2 \rbrace = \lbrace 2, 5, 8, 11, \ldots \rbrace$
   - Con $b = 1$ y módulo $2$:
   - $a \equiv 1 \mod 2 \Rightarrow a - 1 = 2k \Rightarrow a = 2k + 1$
-  - $\overline{1} = \lbrace a \in \mathbb{Z} \mid a \equiv 1 \mod 2 \rbrace = \lbrace 1, 3, 5, 7, \ldots \rbrace$
-  - $\overline{0} = \lbrace a \in \mathbb{Z} \mid a \equiv 0 \mod 2 \rbrace = \lbrace 0, 2, 4, 6, \ldots \rbrace$
-  - Se puede ver que $\mathbb{Z} / \equiv \mod 2 = \lbrace \overline{0}, \overline{1} \rbrace$. Es decir, partimos el conjunto de los enteros en dos clases de equivalencia: los pares y los impares.
+  - $\overline{1} = \lbrace a \in \mathbb{Z} \mid a \equiv_2 1 \rbrace = \lbrace 1, 3, 5, 7, \ldots \rbrace$
+  - $\overline{0} = \lbrace a \in \mathbb{Z} \mid a \equiv_2 0 \rbrace = \lbrace 0, 2, 4, 6, \ldots \rbrace$
+  - Se puede ver que $\mathbb{Z} / \equiv_2 \mod 2 = \lbrace \overline{0}, \overline{1} \rbrace$. Es decir, partimos el conjunto de los enteros en dos clases de equivalencia: los pares y los impares.
 - **Teorema**: Sea $m \in \mathbb{Z}$, $\mathbb{Z}_m = \mathbb{Z} / \equiv \mod m$, el conjunto cociente tiene $m$ clases de equivalencia.
 
 ## Suma y producto en la relación de congruencia
 
-Dados $a, b, c, d \in \mathbb{Z}$ tales que $a \equiv b \mod m$ y $c \equiv d \mod m$, se cumple que:
+Dados $a, b, c, d \in \mathbb{Z}$ tales que $a \equiv_m b$ y $c \equiv_m d$, se cumple que:
 
-- $a + c \equiv b + d \mod m$
-- $a \cdot c \equiv b \cdot d \mod m$
+- $(a + c) \equiv_m (b + d)$
+- $(a \cdot c) \equiv_m (b \cdot d)$
 
 ## Operaciones en $\mathbb{Z}_m$
 
@@ -2202,12 +2202,12 @@ Dados $a, b, c, d \in \mathbb{Z}$ tales que $a \equiv b \mod m$ y $c \equiv d \m
 
 ## Pequeño teorema de Fermat
 
-- Si $p$ es un número primo, entonces $a^{-p} \equiv \overline{a} \mod p$. Si $\overline{a}$ es no nulo, entonces $a^{-p-1} \equiv \overline{1} \mod p$.
+- Si $p$ es un número primo, entonces $a^{-p} \equiv_p \overline{a}$. Si $\overline{a}$ es no nulo, entonces $a^{-p-1} \equiv_p \overline{1}$.
 
 ## Función Euler
 
 - La función Euler $\phi$ es tal que a cada $m \in \mathbb{N}$ le asigna el número $\phi(m)$ de elementos **invertibles** de $\mathbb{Z}_m$.
-- **Teorema de Euler**: Sean $a, m \in \mathbb{Z}$ tales que $MCD(a, m) = 1$, entonces $a^{-\phi(m)} \equiv \overline{1} \mod m$.
+- **Teorema de Euler**: Sean $a, m \in \mathbb{Z}$ tales que $MCD(a, m) = 1$, entonces $a^{-\phi(m)} \equiv_m \overline{1}$.
 
 ---
 

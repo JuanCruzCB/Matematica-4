@@ -415,6 +415,10 @@ $\dots$
 
 **Incorrecto**.
 
+## Números racionales
+
+### Probar cerradura de la suma y el producto en los numeros racionales. (2026-12)
+
 ## Números complejos
 
 ### Qué es la unidad imaginaria $i$? (2026-11)
@@ -785,6 +789,8 @@ Formalmente, dado un conjunto, un elemento $a$ es comparable con otro elemento $
       4. Además: $m + m^{-1} = \begin{pmatrix} a & b \\ b & c \end{pmatrix} + \begin{pmatrix} -a & -b \\ -b & -c \end{pmatrix} = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = e \in G_1$.
 4. Por lo tanto queda probado que el grupo de las matrices simétricas $2 \times 2$ con la suma es un subgrupo de las matrices $2 \times 2$ con la suma.
 
+### Probar que $A_1 = \lbrace \overline{0}, \overline{4}, \overline{8} \rbrace$ y $A_2 = \lbrace \overline{0}, \overline{3}, \overline{6}, \overline{9} \rbrace$ son subgrupos de $Z_12$. Mostrar que cada elemento de $Z_{12}$ se puede expresar como suma de elementos de $A_1$ y $A_2$. (2026-12)
+
 ---
 
 # Aritmética modular
@@ -1110,6 +1116,8 @@ Dado un espacio vectorial $V$, una base de $V$ es un conjunto de vectores $S = \
 1. Son linealmente independientes, es decir que ninguno puede ser escrito como combinación lineal de uno o más de los otros, o equivalentemente $c_1 v_1 + c_2 v_2 + \ldots + c_n v_n = 0$ solo si todos los coeficientes $c_i$ son nulos.
 2. Generan todo el espacio vectorial, es decir $gen(S) = V$, donde $gen(S)$ es el conjunto de todas las combinaciones lineales posibles de vectores de $S$.
 
+### Sea $S = \lbrace (...), (...), (...), (...) \rbrace$. Son los vectores linealmente independientes? Generan $\mathbb{R}^3$? (2026-12)
+
 ### Analizar si el siguiente conjunto es base de $\mathbb{R}^3$: $\lbrace (0, 2, -1); (1, 1, 1); (1, 3, 0) \rbrace$ (2015-09)
 
 1. Para que un conjunto sea base de un espacio vectorial, sus elementos deben ser linealmente independientes y además el conjunto debe generar a todos los vectores posibles de dicho espacio.
@@ -1355,3 +1363,9 @@ Dado un espacio vectorial $V$, una base de $V$ es un conjunto de vectores $S = \
       4. $w_1 = -w_2$
    7. Dado cualquier $\begin{bmatrix} x_2 & y_2 \\ z_2 & w_2 \end{bmatrix} \in W$, tomando $v = \begin{bmatrix} -y_2 & z_2 \\ x_2 & -w_2 \end{bmatrix} \in V$ se tiene $L(v) = \begin{bmatrix} x_2 & y_2 \\ z_2 & w_2 \end{bmatrix}$
    8. Por lo tanto $Im(L) = \mathbb{R}^{2 \times 2}$
+
+### 5. Sea $L$ una transformación lineal y sea $B = \lbrace b_1, b_2, ..., b_n \rbrace$ una base. Probar que: (2026-12)
+
+#### a. si $L(b_i) = 0$ entonces $L$ es la transformación nula.
+
+#### b. si $L(b_i) = b_i$ entonces $L$ es la transformación identidad.

@@ -789,7 +789,7 @@ Formalmente, dado un conjunto, un elemento $a$ es comparable con otro elemento $
       4. Además: $m + m^{-1} = \begin{pmatrix} a & b \\ b & c \end{pmatrix} + \begin{pmatrix} -a & -b \\ -b & -c \end{pmatrix} = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = e \in G_1$.
 4. Por lo tanto queda probado que el grupo de las matrices simétricas $2 \times 2$ con la suma es un subgrupo de las matrices $2 \times 2$ con la suma.
 
-### Probar que $A_1 = \lbrace \overline{0}, \overline{4}, \overline{8} \rbrace$ y $A_2 = \lbrace \overline{0}, \overline{3}, \overline{6}, \overline{9} \rbrace$ son subgrupos de $Z_12$. Mostrar que cada elemento de $Z_{12}$ se puede expresar como suma de elementos de $A_1$ y $A_2$. (2026-12)
+### Probar que $A_1 = \lbrace \overline{0}, \overline{4}, \overline{8} \rbrace$ y $A_2 = \lbrace \overline{0}, \overline{3}, \overline{6}, \overline{9} \rbrace$ son subgrupos de $Z_{12}$. Mostrar que cada elemento de $Z_{12}$ se puede expresar como suma de elementos de $A_1$ y $A_2$. (2026-12)
 
 ---
 
@@ -1116,7 +1116,13 @@ Dado un espacio vectorial $V$, una base de $V$ es un conjunto de vectores $S = \
 1. Son linealmente independientes, es decir que ninguno puede ser escrito como combinación lineal de uno o más de los otros, o equivalentemente $c_1 v_1 + c_2 v_2 + \ldots + c_n v_n = 0$ solo si todos los coeficientes $c_i$ son nulos.
 2. Generan todo el espacio vectorial, es decir $gen(S) = V$, donde $gen(S)$ es el conjunto de todas las combinaciones lineales posibles de vectores de $S$.
 
-### Sea $S = \lbrace (...), (...), (...), (...) \rbrace$. Son los vectores linealmente independientes? Generan $\mathbb{R}^3$? (2026-12)
+### Sea $S = \lbrace (a, b, c), (d, e, f), (g, h, i), (j, k, l) \rbrace$. Son los vectores linealmente independientes? Generan $\mathbb{R}^3$? Es una base de $\mathbb{R}^3$? (2026-12)
+
+1. $Dim(\mathbb{R}^3) = 3$
+2. Por teorema se sabe que todo conjunto de $m$ vectores de $\mathbb{R}^n$ es L.D si $m > n$.
+3. Tenemos $m = 4$, por lo tanto $S$ es L.D.
+4. Como $S$ es L.D, puede o no generar $\mathbb{R}^3$ según quienes sean los escalares de los vectores.
+5. Como toda base debe generar todo el espacio y además ser L.I, $S$ no es una base, ya que no es L.I.
 
 ### Analizar si el siguiente conjunto es base de $\mathbb{R}^3$: $\lbrace (0, 2, -1); (1, 1, 1); (1, 3, 0) \rbrace$ (2015-09)
 
@@ -1364,8 +1370,32 @@ Dado un espacio vectorial $V$, una base de $V$ es un conjunto de vectores $S = \
    7. Dado cualquier $\begin{bmatrix} x_2 & y_2 \\ z_2 & w_2 \end{bmatrix} \in W$, tomando $v = \begin{bmatrix} -y_2 & z_2 \\ x_2 & -w_2 \end{bmatrix} \in V$ se tiene $L(v) = \begin{bmatrix} x_2 & y_2 \\ z_2 & w_2 \end{bmatrix}$
    8. Por lo tanto $Im(L) = \mathbb{R}^{2 \times 2}$
 
-### 5. Sea $L$ una transformación lineal y sea $B = \lbrace b_1, b_2, ..., b_n \rbrace$ una base. Probar que: (2026-12)
+### 5. Sea $L : V \to V$ una transformación lineal y sea $B = \lbrace b_1, b_2, ..., b_n \rbrace$ una base de $V$. Probar que: (2026-12)
 
-#### a. si $L(b_i) = 0$ entonces $L$ es la transformación nula.
+#### a. si $L(b_i) = 0_V$ para todo $i = 1, 2, ..., n$, entonces $L$ es la transformación nula.
 
-#### b. si $L(b_i) = b_i$ entonces $L$ es la transformación identidad.
+1. Sea $v \in V$.
+2. Como $B$ es una base de $V$, todo vector de $V$ se puede expresar como combinación lineal de los vectores de la base: existen escalares $c_1, c_2, \dots, c_n$ tales que $c_1 b_1 + c_2 b_2 + \dots + c_n b_n = v$ con $c_i \in \mathbb{R}$
+3. Como $L$ es una transformación lineal, se cumplen:
+   1. $L(u + w) = L(u) + L(w) \quad \forall u, w \in V$
+   2. $L(\alpha \cdot w) = \alpha \cdot L(w) \quad \forall w \in V, \forall \alpha \in \mathbb{R}$
+4. $L(v) = L(c_1 b_1 + c_2 b_2 + \dots + c_n b_n)$
+5. $L(c_1 b_1 + c_2 b_2 + \dots + c_n b_n) = L(c_1 b_1) + L(c_2 b_2) + \dots + L(c_n b_n)$ (por 3.1)
+6. $L(c_1 b_1) + L(c_2 b_2) + \dots + L(c_n b_n) = c_1 L(b_1) + c_2 L(b_2) + \dots + c_n L(b_n)$ (por 3.2)
+7. $c_1 L(b_1) + c_2 L(b_2) + \dots + c_n L(b_n) = c_1 0_V + c_2 0_V + \dots + c_n 0_V$ (por hipótesis, $L(b_i) = 0_V$)
+8. $c_1 0_V + c_2 0_V + \dots + c_n 0_V = 0_V$ (porque $\alpha \cdot 0_V = 0_V$ para todo $\alpha \in \mathbb{R}$)
+9. Como $v$ era un vector arbitrario y hemos llegado a que $L(v) = 0_V$, se concluye que $L$ es la transformación nula.
+
+#### b. si $L(b_i) = b_i$ para todo $i = 1, 2, ..., n$, entonces $L$ es la transformación identidad.
+
+1. Sea $v \in V$.
+2. Como $B$ es una base de $V$, todo vector de $V$ se puede expresar como combinación lineal de los vectores de la base: existen escalares $c_1, c_2, \dots, c_n$ tales que $c_1 b_1 + c_2 b_2 + \dots + c_n b_n = v$ con $c_i \in \mathbb{R}$
+3. Como $L$ es una transformación lineal, se cumplen:
+   1. $L(u + w) = L(u) + L(w) \quad \forall u, w \in V$
+   2. $L(\alpha \cdot w) = \alpha \cdot L(w) \quad \forall w \in V, \forall \alpha \in \mathbb{R}$
+4. $L(v) = L(c_1 b_1 + c_2 b_2 + \dots + c_n b_n)$
+5. $L(c_1 b_1 + c_2 b_2 + \dots + c_n b_n) = L(c_1 b_1) + L(c_2 b_2) + \dots + L(c_n b_n)$ (por 3.1)
+6. $L(c_1 b_1) + L(c_2 b_2) + \dots + L(c_n b_n) = c_1 L(b_1) + c_2 L(b_2) + \dots + c_n L(b_n)$ (por 3.2)
+7. $c_1 L(b_1) + c_2 L(b_2) + \dots + c_n L(b_n) = c_1 b_1 + c_2 b_2 + \dots + c_n b_n$ (por hipótesis, $L(b_i) = b_i$)
+8. $c_1 b_1 + c_2 b_2 + \dots + c_n b_n = v$ (por 2.)
+9. Como $v$ era un vector arbitrario y hemos llegado a que $L(v) = v$, se concluye que $L$ es la transformación identidad.

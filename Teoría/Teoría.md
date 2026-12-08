@@ -291,6 +291,7 @@
     - [Definición](#definición-28)
     - [Ejemplo](#ejemplo-4)
     - [Teorema y corolario](#teorema-y-corolario)
+    - [Resumen de cuándo un conjunto de vectores es una base](#resumen-de-cuándo-un-conjunto-de-vectores-es-una-base)
   - [Dimensión](#dimensión)
     - [Definición](#definición-29)
     - [Teorema](#teorema-1)
@@ -2437,6 +2438,17 @@ Un conjunto de vectores $v_1, v_2, \ldots, v_n$ forma una base del espacio vecto
 
 - Si $B = \lbrace v_1, v_2, \ldots, v_n \rbrace$ es una base de un espacio vectorial $V$, entonces todo conjunto $M = \lbrace w_1, w_2, \ldots, w_m \rbrace$ con $m > n$ vectores de $V$ es **linealmente dependiente**.
 - Si $B = \lbrace v_1, v_2, \ldots, v_n \rbrace$ y $B' = \lbrace w_1, w_2, \ldots, w_m \rbrace$ son dos bases de un espacio vectorial $V$, entonces $n = m$. Es decir, todas las bases de un espacio vectorial $V$ finitamente generado tienen la misma cantidad de vectores.
+
+### Resumen de cuándo un conjunto de vectores es una base
+
+Dado un espacio vectorial $V$ con dimensión $n$ y un conjunto de $m$ vectores $S = \lbrace v_1, v_2, \ldots, v_m \rbrace$:
+
+| Caso                 | Resultado                | Explicación                                                |
+| -------------------- | ------------------------ | ---------------------------------------------------------- |
+| $S$ es L.D           | ❌ No es una base de $V$ | Toda base debe ser L.I                                     |
+| $S$ es L.I y $m = n$ | ✅ Es una base de $V$    | Todo conjunto L.I de $n$ vectores genera $V$               |
+| $S$ es L.I y $m < n$ | ❌ No es una base de $V$ | No puede generar todo $V$                                  |
+| $m > n$              | ❌ No es una base de $V$ | Todo conjunto de más de $n$ vectores es necesariamente L.D |
 
 ## Dimensión
 
